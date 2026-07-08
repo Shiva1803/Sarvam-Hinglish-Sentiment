@@ -1,0 +1,5 @@
+Model,Accuracy,Macro F1,Weighted F1,Mean Conf,Method
+DistilBERT,46.25,38.81,37.02,96.48,Zero-shot (binary→3class)
+XLM-R,53.05,47.93,46.6,70.5,Zero-shot NLI
+MuRIL (FT),69.09,69.41,69.05,69.97,Fine-tuned on SentiMix train
+IndicBERT (FT),66.06,66.47,66.25,69.88,Fine-tuned on SentiMix train
